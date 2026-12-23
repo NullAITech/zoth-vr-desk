@@ -559,7 +559,7 @@ def create_app(
             "Allow: /\n\n"
             "User-agent: Applebot\n"
             "Allow: /\n\n"
-            "Sitemap: https://zoth.nullai.tech/vr-desk/sitemap.xml\n"
+            "Sitemap: https://zoth.tech/vr-desk/sitemap.xml\n"
         )
 
     @app.get("/sitemap.xml")
@@ -568,7 +568,7 @@ def create_app(
             '<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
             "  <url>\n"
-            "    <loc>https://zoth.nullai.tech/vr-desk/</loc>\n"
+            "    <loc>https://zoth.tech/vr-desk/</loc>\n"
             "    <lastmod>2026-12-13</lastmod>\n"
             "    <changefreq>weekly</changefreq>\n"
             "    <priority>1.0</priority>\n"
