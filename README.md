@@ -163,5 +163,5 @@ adb reverse tcp:8448 tcp:8448
 
 ---
 
-Engineered by Neal Frazier Tech ([@1nc0gn30](https://github.com/1nc0gn30/zoth-vr-desk)) • [NullAI Platform](https://nullai.tech)  
+Engineered by Neal Frazier Tech ([@1nc0gn30](https://github.com/NullAITech/zoth-vr-desk)) • [NullAI Platform](https://nullai.tech)  
 100% open-access (zero paywalls). Support development: [☕ Buy Us a Coffee](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X) • Solana: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK`
